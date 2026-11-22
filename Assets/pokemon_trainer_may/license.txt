@@ -1,0 +1,11 @@
+Model Information:
+* title:	Pokemon Trainer May
+* source:	https://sketchfab.com/3d-models/pokemon-trainer-may-e24245ba96914ff8a08acbf68f8f18d0
+* author:	ijackprovostjr (https://sketchfab.com/ijackprovostjr)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Pokemon Trainer May" (https://sketchfab.com/3d-models/pokemon-trainer-may-e24245ba96914ff8a08acbf68f8f18d0) by ijackprovostjr (https://sketchfab.com/ijackprovostjr) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
